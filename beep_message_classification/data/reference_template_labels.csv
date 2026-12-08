@@ -1,0 +1,41 @@
+template,intent,note
+100% job guarantee hai na,job_guarantee_question,
+after certificate will companies call me,job_guarantee_question,asks about placement outcome
+app me login karte hi logout ho jata hai,login_issue,
+audio missing in lesson 4,course_access,no content-issue intent; closest fit
+"bought by mistake yesterday, need refund",refund_request,
+"cannot login, says user not found",login_issue,
+certificate download link not working,certificate_not_received,
+completed course but certificate nahi aaya,certificate_not_received,
+course ke baad job milegi kya,job_guarantee_question,
+course khul nahi raha app me,course_access,
+data analytics course itna mehenga kyun hai,price_question,
+do you give placement guarantee,job_guarantee_question,
+emi option hai kya 1499 wale course pe,price_question,
+"forgot password, no reset email",login_issue,
+i paid 249 but it shows payment pending,payment_failed,AMBIGUOUS: payment state unclear
+"i want refund, course not useful",refund_request,
+internship dilwaoge kya course ke baad,job_guarantee_question,
+is there any discount code,price_question,
+"login loop on my phone, please fix",login_issue,
+mat bhejo message baar baar,stop_messages,
+module 3 locked even after payment,course_access,AMBIGUOUS: payment went through; partial content locked
+my certificate pdf never came after the final test,certificate_not_received,
+otp nahi aa raha login ke liye,login_issue,
+paisa kat gaya but course nahi khula,payment_failed,AMBIGUOUS: money debited + no access
+payment failed but money debited from my account,payment_failed,
+please cancel my order and return my money,refund_request,
+please stop sending messages,stop_messages,
+price kya hai spoken english ka,price_question,
+"refund chahiye please, galti se buy ho gaya",refund_request,
+refund process kya hai? 3 din pehle liya tha,refund_request,
+remove my number,stop_messages,
+stop,stop_messages,
+student discount milega,price_question,
+"test pass kiya, certificate kab milega",certificate_not_received,
+"transaction failed twice, amount gone. help",payment_failed,
+unsubscribe me,stop_messages,
+"upi se pay kiya, amount deducted, access nahi mila",payment_failed,AMBIGUOUS: money debited + no access
+videos are not loading,course_access,
+where do i find my purchased course,course_access,
+where is my certificate? finished all modules,certificate_not_received,

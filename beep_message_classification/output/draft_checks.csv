@@ -1,0 +1,11 @@
+message_id,intent,message,draft_reply,word_count,auto_check
+M018,payment_failed,payment failed but money debited from my account,"Pareshan na hon, agar paise deduct ho gaye hain toh 5-7 working days mein apne aap revert ho jayenge. Kripya apna UPI transaction ID share karein taaki hum check kar sakein.",31,ok
+M080,payment_failed,"Please help. UPI se pay kiya, amount deducted, access nahi mila asap","Payment failed dikh raha hai toh paise 5-7 working days mein revert ho jayenge. Kripya apna UPI transaction ID dein, hum check karte hain.",24,ok
+M012,refund_request,Bhai refund process kya hai? 3 din pehle liya tha ?,"Refund ke liye kripya batayein ki aapne course ka kitna hissa dekha hai. Purchase ke 7 din ke andar agar 30% se kam content dekha hai, tabhi refund ho sakta hai.",31,ok
+M114,refund_request,"Please help. I want refund, course not useful thanks",We offer a full refund if requested within 7 days of purchase and less than 30% of the course has been watched. Please let us know how much of the course you have completed.,34,ok
+M005,certificate_not_received,"Urgent!! Test pass kiya, certificate kab milega? thanks","Certificate final test pass karne ke 24 ghante ke andar issue kar diya jata hai. Thoda wait karein, aapko mil jayega.",21,ok
+M006,login_issue,"hello sir, otp nahi aa raha login ke liye asap",Login mein OTP ki dikkat ke liye kripya apna registered phone number aur screenshot share karein. Hum check karke aapki help karenge.,22,ok
+M061,course_access,"Hello sir, module 3 locked even after payment? thanks",Is dikkat ke liye kshama chahte hain. Kripya apna registered email aur module ka screenshot bhejein. Hamari team ise check karke aapki help karegi.,24,ok
+M024,price_question,"Hi, EMI option hai kya 1499 wale course pe asap","Data Analytics Pro course Rs 1,499 ka hai. Filhal hamare paas EMI ka option nahi hai.",16,ok
+M046,job_guarantee_question,"Hi, 100% job guarantee hai na?","Our courses focus on providing industry-relevant skills, a certificate, and practical knowledge to help you grow. We do not offer any job or placement guarantees.",25,ok
+M044,stop_messages,Urgent!! STOP ?,You have been unsubscribed from our messages.,7,ok

@@ -1,0 +1,30 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "mock_estimate": false,
+  "messages": 200,
+  "actual_cost_on_free_tier_usd": 0.0,
+  "note": "cost_usd figures below = what the same tokens would cost on the PAID tier",
+  "paid_prices_usd_per_mtok": {
+    "input": 0.25,
+    "output": 1.5
+  },
+  "classification": {
+    "api_calls": 8,
+    "input_tokens": 10235,
+    "output_tokens": 3630,
+    "cost_usd": 0.008004
+  },
+  "drafting": {
+    "api_calls": 1,
+    "input_tokens": 949,
+    "output_tokens": 483,
+    "replies": 10,
+    "cost_usd": 0.000962
+  },
+  "per_1000_messages": {
+    "classification_only_usd": 0.04,
+    "classification_plus_draft_for_every_message_usd": 0.1362,
+    "classification_only_inr": 3.6
+  }
+}

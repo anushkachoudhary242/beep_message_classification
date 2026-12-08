@@ -1,0 +1,201 @@
+message_id,message,intent,source
+M001,Pls reply price kya hai spoken english ka,price_question,llm
+M002,Please help. do you give placement guarantee asap,job_guarantee_question,llm
+M003,Urgent!! student discount milega?,price_question,llm
+M004,Please help. mat bhejo message baar baar,stop_messages,llm
+M005,"Urgent!! Test pass kiya, certificate kab milega? thanks",certificate_not_received,llm
+M006,"hello sir, otp nahi aa raha login ke liye asap",login_issue,llm
+M007,sir mat bhejo message baar baar asap,stop_messages,llm
+M008,sir student discount milega?,price_question,llm
+M009,Bhai please stop sending messages thanks,stop_messages,rule
+M010,sir paisa kat gaya but course nahi khula asap,payment_failed,llm
+M011,"Hi, OTP nahi aa raha login ke liye !!",login_issue,llm
+M012,Bhai refund process kya hai? 3 din pehle liya tha ?,refund_request,llm
+M013,my certificate pdf never came after the final test pls,certificate_not_received,llm
+M014,OTP nahi aa raha login ke liye !!,login_issue,llm
+M015,Please help. unsubscribe me pls,stop_messages,rule
+M016,Pls reply Please cancel my order and return my money !!,refund_request,llm
+M017,"Transaction failed twice, amount gone. help !!",payment_failed,llm
+M018,payment failed but money debited from my account,payment_failed,llm
+M019,"Hello sir, app me login karte hi logout ho jata hai thanks",login_issue,llm
+M020,Urgent!! is there any discount code,price_question,llm
+M021,sir Data Analytics course itna mehenga kyun hai? asap,price_question,llm
+M022,after certificate will companies call me ?,job_guarantee_question,llm
+M023,"Hi, refund chahiye please, galti se buy ho gaya ?",refund_request,llm
+M024,"Hi, EMI option hai kya 1499 wale course pe asap",price_question,llm
+M025,"Hi, is there any discount code pls",price_question,llm
+M026,my certificate pdf never came after the final test pls,certificate_not_received,llm
+M027,student discount milega? !!,price_question,llm
+M028,"hello sir, stop",stop_messages,rule
+M029,sir please stop sending messages !!,stop_messages,rule
+M030,"transaction failed twice, amount gone. help asap",payment_failed,llm
+M031,sir where do i find my purchased course pls,course_access,llm
+M032,Please help. OTP nahi aa raha login ke liye,login_issue,llm
+M033,Bhai internship dilwaoge kya course ke baad,job_guarantee_question,llm
+M034,"hi, price kya hai spoken english ka thanks",price_question,llm
+M035,"Hi, is there any discount code asap",price_question,llm
+M036,Bhai price kya hai spoken english ka,price_question,llm
+M037,OTP nahi aa raha login ke liye thanks,login_issue,llm
+M038,"hi, where is my certificate? finished all modules ?",certificate_not_received,llm
+M039,"sir cannot login, says user not found",login_issue,llm
+M040,Pls reply Please cancel my order and return my money pls,refund_request,llm
+M041,"Urgent!! forgot password, no reset email ?",login_issue,llm
+M042,"Hi, videos are not loading !!",course_access,llm
+M043,"hi, stop pls",stop_messages,rule
+M044,Urgent!! STOP ?,stop_messages,rule
+M045,"sir cannot login, says user not found !!",login_issue,llm
+M046,"Hi, 100% job guarantee hai na?",job_guarantee_question,llm
+M047,"Hi, student discount milega? pls",price_question,llm
+M048,refund process kya hai? 3 din pehle liya tha,refund_request,llm
+M049,Urgent!! certificate download link not working,certificate_not_received,llm
+M050,Please help. after certificate will companies call me,job_guarantee_question,llm
+M051,Please help. please stop sending messages,stop_messages,rule
+M052,"Please help. Login loop on my phone, please fix",login_issue,llm
+M053,Pls reply payment failed but money debited from my account thanks,payment_failed,llm
+M054,"Hello sir, Please cancel my order and return my money",refund_request,llm
+M055,"Hi, payment failed but money debited from my account asap",payment_failed,llm
+M056,bhai do you give placement guarantee thanks,job_guarantee_question,llm
+M057,"Hi, Where is my certificate? finished all modules !!",certificate_not_received,llm
+M058,remove my number pls,stop_messages,rule
+M059,"refund chahiye please, galti se buy ho gaya asap",refund_request,llm
+M060,"Pls reply refund chahiye please, galti se buy ho gaya pls",refund_request,llm
+M061,"Hello sir, module 3 locked even after payment? thanks",course_access,llm
+M062,bhai emi option hai kya 1499 wale course pe pls,price_question,llm
+M063,Please help. certificate download link not working,certificate_not_received,llm
+M064,"Hello sir, remove my number !!",stop_messages,rule
+M065,price kya hai spoken english ka,price_question,llm
+M066,Pls reply do you give placement guarantee thanks,job_guarantee_question,llm
+M067,Bhai internship dilwaoge kya course ke baad !!,job_guarantee_question,llm
+M068,"urgent!! refund chahiye please, galti se buy ho gaya !!",refund_request,llm
+M069,"Hello sir, student discount milega? pls",price_question,llm
+M070,"hello sir, remove my number",stop_messages,rule
+M071,"Transaction failed twice, amount gone. help",payment_failed,llm
+M072,Please help. student discount milega? pls,price_question,llm
+M073,"sir Login loop on my phone, please fix",login_issue,llm
+M074,"Hello sir, STOP asap",stop_messages,rule
+M075,Urgent!! is there any discount code !!,price_question,llm
+M076,"Pls reply Test pass kiya, certificate kab milega?",certificate_not_received,llm
+M077,"Hello sir, is there any discount code",price_question,llm
+M078,"Hello sir, OTP nahi aa raha login ke liye asap",login_issue,llm
+M079,Please help. mat bhejo message baar baar,stop_messages,llm
+M080,"Please help. UPI se pay kiya, amount deducted, access nahi mila asap",payment_failed,llm
+M081,bhai stop pls,stop_messages,rule
+M082,"Hi, course ke baad job milegi kya? asap",job_guarantee_question,llm
+M083,remove my number !!,stop_messages,rule
+M084,Please help. certificate download link not working,certificate_not_received,llm
+M085,Bhai I paid 249 but it shows payment pending !!,payment_failed,llm
+M086,Urgent!! my certificate pdf never came after the final test ?,certificate_not_received,llm
+M087,"Hello sir, Data Analytics course itna mehenga kyun hai? pls",price_question,llm
+M088,Bhai price kya hai spoken english ka pls,price_question,llm
+M089,Pls reply module 3 locked even after payment? asap,course_access,llm
+M090,"Bhai Login loop on my phone, please fix thanks",login_issue,llm
+M091,"Hi, module 3 locked even after payment? pls",course_access,llm
+M092,Urgent!! 100% job guarantee hai na? thanks,job_guarantee_question,llm
+M093,Urgent!! Where is my certificate? finished all modules ?,certificate_not_received,llm
+M094,Bhai mat bhejo message baar baar !!,stop_messages,llm
+M095,sir course khul nahi raha app me pls,course_access,llm
+M096,Bhai unsubscribe me,stop_messages,rule
+M097,"Please help. bought by mistake yesterday, need refund ?",refund_request,llm
+M098,"Hello sir, bought by mistake yesterday, need refund",refund_request,llm
+M099,"Hi, Where is my certificate? finished all modules asap",certificate_not_received,llm
+M100,"sir login loop on my phone, please fix asap",login_issue,llm
+M101,"Hi, unsubscribe me",stop_messages,rule
+M102,Pls reply student discount milega? ?,price_question,llm
+M103,Urgent!! completed course but certificate nahi aaya pls,certificate_not_received,llm
+M104,"Hello sir, Test pass kiya, certificate kab milega?",certificate_not_received,llm
+M105,Bhai remove my number asap,stop_messages,rule
+M106,"hi, otp nahi aa raha login ke liye !!",login_issue,llm
+M107,"Bhai bought by mistake yesterday, need refund pls",refund_request,llm
+M108,pls reply data analytics course itna mehenga kyun hai? !!,price_question,llm
+M109,"Hello sir, my certificate pdf never came after the final test asap",certificate_not_received,llm
+M110,Bhai please stop sending messages ?,stop_messages,rule
+M111,certificate download link not working asap,certificate_not_received,llm
+M112,"Urgent!! bought by mistake yesterday, need refund asap",refund_request,llm
+M113,Bhai module 3 locked even after payment? !!,course_access,llm
+M114,"Please help. I want refund, course not useful thanks",refund_request,llm
+M115,after certificate will companies call me pls,job_guarantee_question,llm
+M116,"Hi, Please cancel my order and return my money ?",refund_request,llm
+M117,"Hello sir, I paid 249 but it shows payment pending ?",payment_failed,llm
+M118,my certificate pdf never came after the final test asap,certificate_not_received,llm
+M119,"please help. bought by mistake yesterday, need refund ?",refund_request,llm
+M120,"sir test pass kiya, certificate kab milega? !!",certificate_not_received,llm
+M121,Please help. Please cancel my order and return my money !!,refund_request,llm
+M122,Please help. completed course but certificate nahi aaya pls,certificate_not_received,llm
+M123,after certificate will companies call me,job_guarantee_question,llm
+M124,Urgent!! price kya hai spoken english ka,price_question,llm
+M125,"hi, completed course but certificate nahi aaya thanks",certificate_not_received,llm
+M126,"Hello sir, Please cancel my order and return my money",refund_request,llm
+M127,"bought by mistake yesterday, need refund !!",refund_request,llm
+M128,sir certificate download link not working,certificate_not_received,llm
+M129,"Hi, price kya hai spoken english ka ?",price_question,llm
+M130,Pls reply refund process kya hai? 3 din pehle liya tha pls,refund_request,llm
+M131,Bhai do you give placement guarantee ?,job_guarantee_question,llm
+M132,Data Analytics course itna mehenga kyun hai?,price_question,llm
+M133,"Hi, payment failed but money debited from my account ?",payment_failed,llm
+M134,Urgent!! price kya hai spoken english ka ?,price_question,llm
+M135,"Hi, Data Analytics course itna mehenga kyun hai? ?",price_question,llm
+M136,Pls reply remove my number ?,stop_messages,rule
+M137,"Hi, UPI se pay kiya, amount deducted, access nahi mila !!",payment_failed,llm
+M138,Data Analytics course itna mehenga kyun hai? thanks,price_question,llm
+M139,Data Analytics course itna mehenga kyun hai? thanks,price_question,llm
+M140,"hello sir, refund process kya hai? 3 din pehle liya tha",refund_request,llm
+M141,"Pls reply forgot password, no reset email ?",login_issue,llm
+M142,Urgent!! OTP nahi aa raha login ke liye ?,login_issue,llm
+M143,Pls reply price kya hai spoken english ka thanks,price_question,llm
+M144,Pls reply audio missing in lesson 4,course_access,llm
+M145,Pls reply STOP pls,stop_messages,rule
+M146,"Hi, internship dilwaoge kya course ke baad",job_guarantee_question,llm
+M147,module 3 locked even after payment? asap,course_access,llm
+M148,Pls reply price kya hai spoken english ka ?,price_question,llm
+M149,OTP nahi aa raha login ke liye !!,login_issue,llm
+M150,sir course khul nahi raha app me,course_access,llm
+M151,mat bhejo message baar baar ?,stop_messages,llm
+M152,paisa kat gaya but course nahi khula thanks,payment_failed,llm
+M153,Bhai course khul nahi raha app me,course_access,llm
+M154,"hello sir, price kya hai spoken english ka ?",price_question,llm
+M155,Urgent!! student discount milega? thanks,price_question,llm
+M156,"Hi, Where is my certificate? finished all modules asap",certificate_not_received,llm
+M157,Pls reply payment failed but money debited from my account asap,payment_failed,llm
+M158,pls reply mat bhejo message baar baar ?,stop_messages,llm
+M159,Urgent!! course ke baad job milegi kya? thanks,job_guarantee_question,llm
+M160,Bhai paisa kat gaya but course nahi khula,payment_failed,llm
+M161,Urgent!! Please cancel my order and return my money,refund_request,llm
+M162,"Urgent!! refund chahiye please, galti se buy ho gaya thanks",refund_request,llm
+M163,sir course ke baad job milegi kya?,job_guarantee_question,llm
+M164,"Hi, cannot login, says user not found ?",login_issue,llm
+M165,"Please help. cannot login, says user not found pls",login_issue,llm
+M166,Please help. payment failed but money debited from my account ?,payment_failed,llm
+M167,"Bhai bought by mistake yesterday, need refund ?",refund_request,llm
+M168,internship dilwaoge kya course ke baad !!,job_guarantee_question,llm
+M169,Please help. my certificate pdf never came after the final test pls,certificate_not_received,llm
+M170,"I want refund, course not useful ?",refund_request,llm
+M171,"Please help. forgot password, no reset email ?",login_issue,llm
+M172,Please help. please stop sending messages ?,stop_messages,rule
+M173,"please help. forgot password, no reset email thanks",login_issue,llm
+M174,"Bhai UPI se pay kiya, amount deducted, access nahi mila thanks",payment_failed,llm
+M175,"Pls reply cannot login, says user not found",login_issue,llm
+M176,"Hello sir, internship dilwaoge kya course ke baad thanks",job_guarantee_question,llm
+M177,module 3 locked even after payment?,course_access,llm
+M178,mat bhejo message baar baar,stop_messages,llm
+M179,STOP !!,stop_messages,rule
+M180,"Hello sir, STOP thanks",stop_messages,rule
+M181,"Hello sir, mat bhejo message baar baar",stop_messages,llm
+M182,Bhai do you give placement guarantee,job_guarantee_question,llm
+M183,"hello sir, 100% job guarantee hai na? asap",job_guarantee_question,llm
+M184,internship dilwaoge kya course ke baad !!,job_guarantee_question,llm
+M185,course khul nahi raha app me thanks,course_access,llm
+M186,"Please help. cannot login, says user not found pls",login_issue,llm
+M187,"Hello sir, refund chahiye please, galti se buy ho gaya asap",refund_request,llm
+M188,Bhai app me login karte hi logout ho jata hai !!,login_issue,llm
+M189,"Hello sir, audio missing in lesson 4 !!",course_access,llm
+M190,Please help. where do I find my purchased course pls,course_access,llm
+M191,course ke baad job milegi kya? thanks,job_guarantee_question,llm
+M192,Bhai course khul nahi raha app me asap,course_access,llm
+M193,mat bhejo message baar baar,stop_messages,llm
+M194,sir STOP asap,stop_messages,rule
+M195,I paid 249 but it shows payment pending,payment_failed,llm
+M196,"Test pass kiya, certificate kab milega? ?",certificate_not_received,llm
+M197,Please help. is there any discount code asap,price_question,llm
+M198,payment failed but money debited from my account,payment_failed,llm
+M199,Bhai unsubscribe me ?,stop_messages,rule
+M200,"hello sir, after certificate will companies call me ?",job_guarantee_question,llm
